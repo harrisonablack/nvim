@@ -4,7 +4,7 @@
 
 
 
-> *"This morning I realised in horror that I was actually working on a project instead of messing with my neovim configuration"* - Sylvan "Vimothee" Franklin
+> *"This morning I realised in horror that I was actually working on a project instead of messing with my neovim configuration"* - Sylvan "Neovimothee" Franklin
 
 ![](/img/nvim.png)
 
